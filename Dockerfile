@@ -41,4 +41,4 @@ EXPOSE 5000
 
 # La commande pour démarrer l'application.
 # 'npm start' est défini dans package.json comme "NODE_ENV=production node dist/index.js"
-CMD ["npm", "start"]
+CMD ["node", "dist/index.js"]

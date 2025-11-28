@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  dunesimmoalgerie:
+    build: .
+    container_name: dunesimmoalgerie
+    restart: unless-stopped
+    ports:
+      - "8000:5000"
+    networks:
+      - webproxy
+
+networks:
+  webproxy:
+    name: webproxy
+    driver: bridge
